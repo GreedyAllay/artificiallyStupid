@@ -1,1 +1,1 @@
-python -m http.server 6090
+start chrome http://localhost:6090 && python -m http.server 6090
